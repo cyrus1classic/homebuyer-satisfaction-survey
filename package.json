@@ -1,0 +1,41 @@
+{
+  "name": "emoji-multiplayer-game",
+  "version": "1.0.0",
+  "description": "A simple 2D multiplayer web game where players select emoji characters and interact in a shared world",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:pbt": "jest --testNamePattern=\"Property\"",
+    "build": "echo 'Build step for client assets if needed'",
+    "vercel-build": "echo 'Vercel build completed'"
+  },
+  "keywords": [
+    "multiplayer",
+    "game",
+    "emoji",
+    "websocket",
+    "realtime"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "qrcode": "^1.5.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "fast-check": "^3.15.0",
+    "nodemon": "^3.0.2",
+    "@types/jest": "^29.5.8",
+    "socket.io-client": "^4.7.4",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
